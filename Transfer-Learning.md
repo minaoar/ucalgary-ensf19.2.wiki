@@ -1,0 +1,1 @@
+If there is already a trained model on a relevant dataset, but the target dataset or classification is different, transfer learning can be used to fine tune the classification using a new dataset.
